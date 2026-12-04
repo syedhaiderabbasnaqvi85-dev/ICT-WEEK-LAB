@@ -19,3 +19,5 @@ In this lab, I learned:
 - How to save changes using Commit with a clear message
 - How to create a new Branch, make changes and open a Pull Request
 - How to check Commit History
+- ## Lab Topics
+GitHub, README, Branch, Pull Request
